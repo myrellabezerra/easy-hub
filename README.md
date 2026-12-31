@@ -4,7 +4,7 @@ Portfólio dos projetos Easy, criados por Myrella Bezerra: sistemas web simples 
 
 | Projeto | O que é | Status |
 |---|---|---|
-| [AgendEasy](https://myrellabezerra.github.io/easy-hub/agendeasy/) | Agendamentos online para barbeiros e designers de sobrancelhas | No ar (v1.1) |
+| [AgendEasy](https://myrellabezerra.github.io/easy-hub/agendeasy/) | Agendamentos online para barbeiros e designers de sobrancelhas | Em breve (v1.1) |
 | SmartEasy | Gestão de ordens de serviço para assistências técnicas | Protótipo |
 
 ## Estrutura
