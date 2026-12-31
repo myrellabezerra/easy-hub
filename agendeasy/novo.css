@@ -318,3 +318,57 @@ footer { padding-bottom: 120px; }
 /* cada celular com a própria altura, sem esticar */
 .phones { align-items: flex-start; }
 .row-media { justify-items: center; }
+
+/* ================= No celular, Planos e Dúvidas com volume ================= */
+main > .mobile { grid-template-columns: 1.05fr 1fr; gap: 40px; max-width: 1180px; width: calc(100% - 40px); margin: 40px auto; padding: 90px 70px; overflow: hidden; border-radius: 48px; clip-path: none; color: rgba(250, 249, 246, .78);
+  background: radial-gradient(560px 420px at 78% 45%, rgba(0, 130, 230, .65), transparent 68%), radial-gradient(500px 360px at 0% 100%, rgba(255, 205, 130, .2), transparent 65%), linear-gradient(150deg, #17324a, #0f2233);
+  box-shadow: 0 50px 100px -40px rgba(5, 14, 22, .6), inset 0 1px 0 rgba(255, 255, 255, .08); }
+.mobile h2 { color: #faf9f6; }
+.mobile .kicker { color: var(--peach); }
+.perks { display: grid; gap: 14px; margin-top: 36px; }
+.perks li { display: flex; align-items: center; gap: 16px; padding: 16px 20px; border: 1px solid rgba(255, 255, 255, .12); border-radius: 20px; background: rgba(255, 255, 255, .06); line-height: 1.5; font-size: .95rem; }
+.perks span { display: grid; place-items: center; flex: none; width: 46px; height: 46px; border-radius: 14px; background: var(--peach); color: #14293a; }
+.perks svg { width: 22px; height: 22px; }
+.perks b { display: block; color: #faf9f6; font: 700 1.05rem Outfit, sans-serif; }
+.mobile .phones { position: relative; }
+.mobile .phones::before { content: ""; position: absolute; width: 440px; height: 440px; top: 50%; left: 50%; translate: -50% -50%; border: 1px dashed rgba(255, 205, 130, .35); border-radius: 50%; box-shadow: 0 0 0 60px rgba(255, 255, 255, .025); }
+.mobile .phone { position: relative; width: 240px; border-color: #05101a; box-shadow: 0 0 0 2px rgba(255, 255, 255, .14), 0 50px 80px -30px #000; rotate: -4deg; }
+.mobile .phone.lower { rotate: 5deg; animation: bob 7s ease-in-out infinite; }
+
+main > .plans { position: relative; isolation: isolate; }
+.plans::before { content: ""; position: absolute; z-index: -1; inset: 180px 0 40px; background: radial-gradient(420px 320px at 30% 55%, rgba(0, 110, 200, .3), transparent 70%), radial-gradient(420px 320px at 72% 45%, rgba(255, 205, 130, .42), transparent 70%); }
+.plan { width: 420px; overflow: hidden; }
+.plan .tag { top: 26px; left: auto; right: 26px; }
+.plan h3 { font-size: 1.8rem; }
+.pitch { margin-top: 8px; color: var(--text); font-size: .95rem; }
+.price { font-size: 4.4rem; }
+.plan.best { scale: 1.04; background: radial-gradient(360px 260px at 100% 0%, rgba(255, 205, 130, .28), transparent 70%), linear-gradient(160deg, #1b3a55, #0f2233); border: 2px solid var(--peach); box-shadow: 0 40px 90px -30px rgba(255, 171, 110, .55); }
+.plan.best .pitch { color: rgba(250, 249, 246, .72); }
+.plan .btn { min-height: 60px; }
+
+main > .faq { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: start; background: none; box-shadow: none; clip-path: none; text-align: left; }
+.faq-side { position: sticky; top: 120px; padding: 44px 38px; border-radius: 36px; color: rgba(250, 249, 246, .8); background: radial-gradient(340px 260px at 100% 100%, rgba(255, 205, 130, .3), transparent 70%), linear-gradient(150deg, #14293a, #00508f); box-shadow: 0 40px 80px -36px rgba(5, 14, 22, .7); }
+.faq-side h2 { margin: 0 0 18px; color: #faf9f6; font-size: clamp(1.9rem, 3vw, 2.5rem); }
+.faq-side .kicker { color: var(--peach); }
+.faq-side .btn { margin-top: 30px; }
+.faq-list { counter-reset: duvida; }
+.faq-list details { counter-increment: duvida; max-width: none; margin: 0 0 16px; box-shadow: var(--shadow); transition: border-color .25s, translate .25s; }
+.faq-list details:hover, .faq-list details[open] { border-color: var(--peach); translate: 6px 0; }
+.faq-list summary { align-items: center; justify-content: flex-start; font-size: 1.05rem; }
+.faq-list summary::before { content: counter(duvida); display: grid; place-items: center; flex: none; width: 38px; height: 38px; border-radius: 12px; background: var(--peach); color: #14293a; font: 800 1rem Outfit, sans-serif; }
+.faq-list summary::after { margin-left: auto; }
+.faq-list details p { padding-left: 54px; }
+
+@media (max-width: 960px) {
+  main > .mobile { grid-template-columns: 1fr; padding: 56px 24px; }
+  main > .faq { grid-template-columns: 1fr; gap: 28px; }
+  .faq-side { position: static; }
+}
+@media (max-width: 600px) {
+  main > .mobile { width: calc(100% - 20px); padding: 44px 16px; border-radius: 32px; }
+  .mobile .phone { width: 47%; }
+  .mobile .phones::before { display: none; }
+  .plan { width: 100%; } .plan.best { scale: 1; }
+  .plan .tag { position: static; align-self: flex-start; margin-bottom: 14px; }
+  .faq-list details p { padding-left: 0; }
+}
