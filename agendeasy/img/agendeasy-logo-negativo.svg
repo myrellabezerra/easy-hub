@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" role="img" aria-labelledby="title desc">
+  <title id="title">AgendEasy</title>
+  <desc id="desc">Logotipo AgendEasy com ícone minimalista de calendário e check, em cor clara para fundos escuros.</desc>
+  <g fill="none" stroke="#FAF9F6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="18" y="55" width="142" height="137" rx="25" stroke-width="13"/>
+    <path d="M20 91 H158" stroke-width="13"/>
+    <path d="M54 22 V58 M124 22 V58" stroke-width="13"/>
+    <path d="M52 123 L76 148 L124 101" stroke-width="13"/>
+  </g>
+  <text x="194" y="145" font-family="Inter, Poppins, Montserrat, Arial, sans-serif" font-size="100" font-weight="700" letter-spacing="-4" fill="#FAF9F6">Agend<tspan font-weight="600" fill="#FFCD82">Easy</tspan></text>
+</svg>
