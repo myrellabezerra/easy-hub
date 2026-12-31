@@ -41,7 +41,6 @@
       <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
       <symbol id="i-copy" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/></g></symbol>
       <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.84-2.06 3.79-2.06 4.05 0 4.8 2.66 4.8 6.13v5.43h-4v-4.82c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.9h-4v-11Z"/></symbol>
-      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.58 9.58 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
       <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></g></symbol>
       <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5.1 5.24-1.37A9.9 9.9 0 1 0 12.04 2Zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.1.82.83-3.03-.2-.31a8.22 8.22 0 1 1 6.95 3.85Zm4.5-6.16c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.13-.16.24-.63.8-.78.96-.14.17-.29.19-.53.06a6.7 6.7 0 0 1-3.32-2.9c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.43l-.75-1.82c-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.74 2.74 0 0 0-.86 2.04 4.76 4.76 0 0 0 1 2.53 10.9 10.9 0 0 0 4.17 3.68c1.55.67 2.16.73 2.94.61.47-.07 1.46-.6 1.66-1.17.21-.58.21-1.07.15-1.17-.06-.1-.22-.17-.47-.29Z"/></symbol>
     </defs>
@@ -268,13 +267,6 @@
               <svg class="ci-arrow" aria-hidden="true"><use href="#i-arrow-out"/></svg>
             </a>
           </li>
-          <li>
-            <a class="contact-item" href="https://github.com/myrellabezerra" target="_blank" rel="noopener">
-              <span class="ci-icon"><svg aria-hidden="true"><use href="#i-github"/></svg></span>
-              <span class="ci-text"><strong>GitHub</strong><small>myrellabezerra</small></span>
-              <svg class="ci-arrow" aria-hidden="true"><use href="#i-arrow-out"/></svg>
-            </a>
-          </li>
           <!-- E-mail e WhatsApp: preencha em assets/js/main.js (CONTATOS) para aparecerem -->
           <li data-contact="email" hidden>
             <div class="contact-item">
@@ -308,6 +300,13 @@
       <a class="to-top" href="#inicio">Voltar ao topo <svg aria-hidden="true"><use href="#i-arrow-up"/></svg></a>
     </div>
   </footer>
+
+  <!-- WhatsApp flutuante (aparece quando CONTATOS.whatsapp está preenchido) -->
+  <a class="zap" href="#contatos" target="_blank" rel="noopener" aria-label="Falar no WhatsApp" hidden>
+    <span class="zap-btn"><svg aria-hidden="true"><use href="#i-whatsapp"/></svg></span>
+    <span class="zap-pop" aria-hidden="true"><img src="assets/img/avatar.png" alt="" width="134" height="134"></span>
+    <span class="zap-hello" aria-hidden="true">Olá! 👋</span>
+  </a>
 
   <div class="toast" role="status" aria-live="polite"></div>
 

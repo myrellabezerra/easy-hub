@@ -30,7 +30,7 @@ easy-hub/
 
 ## Contatos
 
-LinkedIn e GitHub já aparecem. Para mostrar e-mail e WhatsApp, preencha `CONTATOS` no topo de
+LinkedIn e WhatsApp já aparecem. Para mostrar o e-mail, preencha `CONTATOS` no topo de
 `assets/js/main.js`. Os campos vazios ficam escondidos.
 
 ## Executando

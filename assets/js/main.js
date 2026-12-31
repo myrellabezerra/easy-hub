@@ -8,7 +8,7 @@
    - whatsapp: só números, com DDI e DDD (ex.: "5581999999999") */
 const CONTATOS = {
   email: "",
-  whatsapp: "",
+  whatsapp: "5581987755017",
 };
 
 (() => {
@@ -92,6 +92,11 @@ const CONTATOS = {
     const m = whatsapp.match(/^(\d{2})(\d{2})(\d{4,5})(\d{4})$/);
     item.querySelector("[data-contact-label]").textContent = m ? `+${m[1]} (${m[2]}) ${m[3]}-${m[4]}` : `+${whatsapp}`;
     item.hidden = false;
+
+    // Botão flutuante
+    const float = document.querySelector(".zap");
+    float.href = `https://wa.me/${whatsapp}?text=${encodeURIComponent("Olá! Vim pelo site do EasyHub.")}`;
+    float.hidden = false;
   }
 
   // Ano no rodapé
