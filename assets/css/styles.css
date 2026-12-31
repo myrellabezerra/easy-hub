@@ -179,8 +179,7 @@ main :focus-visible { outline-color: var(--primary); }
 .site-header.is-scrolled .header-inner { box-shadow: 0 14px 34px rgba(5, 14, 22, 0.34); }
 
 .brand { display: inline-flex; align-items: center; gap: 10px; margin-right: auto; text-decoration: none; }
-.brand-name { font-family: var(--font-display); font-weight: 800; font-size: 1.3rem; color: var(--cream); letter-spacing: -0.01em; }
-.brand-name span { color: var(--peach); }
+.wordmark { height: 28px; width: auto; margin-top: 5px; } /* compensa a perna do "y" */
 
 .site-nav { display: flex; align-items: center; gap: 4px; }
 .site-nav a {
@@ -627,9 +626,9 @@ a.contact-item:hover .ci-arrow { color: var(--ink); transform: translate(3px, -3
 .site-footer { padding: 40px 0 104px; font-size: 0.9rem; color: var(--text-muted); }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
 .site-footer .brand { margin-right: 0; }
-.site-footer .brand-name { color: var(--text-strong); font-size: 1.15rem; }
-.site-footer .brand-name span { color: var(--blue-text); }
-:root[data-theme="dark"] .site-footer .brand-name span { color: var(--peach); }
+.site-footer .wordmark { height: 26px; }
+.site-footer .wordmark-cream, :root[data-theme="dark"] .site-footer .wordmark-navy { display: none; }
+:root[data-theme="dark"] .site-footer .wordmark-cream { display: block; }
 .to-top {
   display: inline-flex; align-items: center; gap: 6px;
   font-weight: 600; color: var(--text-strong); text-decoration: none;
@@ -750,7 +749,7 @@ a.contact-item:hover .ci-arrow { color: var(--ink); transform: translate(3px, -3
 @media (max-width: 680px) {
   .container { padding: 0 18px; }
   .site-nav a:not(.nav-cta) { display: none; }
-  .brand-name { font-size: 1.15rem; }
+  .wordmark { height: 23px; }
   .site-header { padding: 0 10px; }
   .header-inner { gap: 12px; padding: 0 10px 0 14px; }
   .hero { padding: calc(48px + var(--header-h) + var(--header-gap)) 0 90px; border-radius: 0 0 32px 32px; }
