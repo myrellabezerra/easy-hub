@@ -314,3 +314,7 @@ footer { padding-bottom: 120px; }
 .no { color: var(--text); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 @media (max-width: 600px) { .compare-box { padding: 8px 10px 20px; } .compare th, .compare td { padding: 13px 4px; font-size: .85rem; } .compare thead th { font-size: .9rem; } }
+
+/* cada celular com a própria altura, sem esticar */
+.phones { align-items: flex-start; }
+.row-media { justify-items: center; }
